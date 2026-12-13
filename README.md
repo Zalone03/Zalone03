@@ -30,7 +30,7 @@
 <a name="sobre"></a>
 <img src="assets/sec-sobre.svg" width="100%" alt="Sobre mim" />
 
-Sou o Guilherme, mais conhecido como **Zalone**. Moro em Gaspar (SC) e sou desenvolvedor full stack na **Oliveira Ritzmann Advogados**, onde construo os robôs de RPA do escritório e as ferramentas que a equipe usa para acompanhar cada um deles.
+Sou o Guilherme, aqui conhecido como **Zalone**. Moro em Gaspar (SC) e sou desenvolvedor na **Oliveira Ritzmann Advogados**, onde construo robôs RPA do escritório e ferramentas que a equipe usa e acompanha.
 
 Comecei em TI depois de ser jovem aprendiz, passei por suporte e infraestrutura e hoje trabalho com desenvolvimento. Curso **Análise e Desenvolvimento de Sistemas no IFSC**.
 
@@ -67,10 +67,6 @@ Suporte técnico, Windows e telefonia para a equipe do escritório. Foi daqui qu
 <br>
 
 Suporte técnico, manutenção de computadores, redes e os primeiros trabalhos com web design e programação.
-
-> "O Guilherme é um jovem fora da curva."
-> <br><sub>Ana Paula Woiciechowski, que me supervisionou na IDIMEX</sub>
-
 </details>
 
 <br>

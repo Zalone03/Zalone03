@@ -3,11 +3,7 @@
 <img src="assets/intro.svg" width="100%" alt="Guilherme Vinícius de Souza (Zalone), desenvolvedor full stack e automação" />
 
 
-Você é o visitante:
-<br>
-<img src="https://komarev.com/ghpvc/?username=Zalone03&label=N%C2%BA&color=00FF9C&style=flat-square" height="28" alt="Contador de visitas do perfil" />
-<br>
-deste perfil. Seja bem-vindo!
+Você é o visitante:ㅤ <img src="https://komarev.com/ghpvc/?username=Zalone03&label=N%C2%BA&color=00FF9C&style=flat-square" height="28" alt="Contador de visitas do perfil" />ㅤdeste perfil. Seja bem-vindo!
 
 
 <a href="https://www.linkedin.com/in/guilherme-vin%C3%ADcius-souza/"><img src="https://img.shields.io/badge/linkedin-000?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0iIzAwRkY5QyI%2BPGNpcmNsZSBjeD0iNS41IiBjeT0iNS4yIiByPSIyLjMiLz48cmVjdCB4PSIzLjUiIHk9IjkiIHdpZHRoPSI0IiBoZWlnaHQ9IjEyIiByeD0iLjYiLz48cGF0aCBkPSJNMTAgOWgzLjh2MS43Yy42LTEuMSAyLTIgMy45LTIgMyAwIDQuMyAxLjkgNC4zIDVWMjFoLTR2LTYuNWMwLTEuNi0uNi0yLjUtMS45LTIuNS0xLjQgMC0yLjEgMS0yLjEgMi41VjIxaC00eiIvPjwvZz48L3N2Zz4%3D" alt="LinkedIn" /></a>
